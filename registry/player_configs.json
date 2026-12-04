@@ -1254,10 +1254,14 @@
     "d15135c2": { "sig": "mn(26,8738,INPUT)", "nClass": "wn", "sts": 20789 },
     "e671cd2d": { "sig": "mn(26,8738,INPUT)", "nClass": "wn", "sts": 20789 },
     "e68c4230": { "sig": "fh(26,8738,INPUT)", "nClass": "eh", "sts": 20789 },
+    "127d5077": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
+    "30dcd653": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
+    "3cdabd7d": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
     "772c2c97": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
     "81440408": { "sig": "dEa(1,5671,INPUT)", "nClass": "mi", "sts": 20790 },
     "b58da433": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
     "d681e4d8": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 },
-    "db42851b": { "sig": "dEa(1,5671,INPUT)", "nClass": "mi", "sts": 20790 }
+    "db42851b": { "sig": "dEa(1,5671,INPUT)", "nClass": "mi", "sts": 20790 },
+    "fa94eaa9": { "sig": "dEa(1,5671,INPUT)", "nClass": "li", "sts": 20790 }
   }
 }
